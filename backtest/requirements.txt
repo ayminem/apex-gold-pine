@@ -1,0 +1,2 @@
+# Apex Gold Pro backtester uses Python 3.9+ standard library only.
+# No third-party packages are required.
